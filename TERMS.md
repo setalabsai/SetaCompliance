@@ -30,8 +30,8 @@ accordingly.
 ## 3. Fees and payment
 
 Fees, milestones, and billing frequency are set in the SOW. Unless stated
-otherwise, invoices are due within 14 days of issue. Fees are exclusive of VAT
-and other applicable taxes. Late amounts may accrue interest at the lower of 1.5%
+otherwise, invoices are due within 14 days of issue. Fees are exclusive of Israeli VAT
+and any other applicable taxes, which are added where required by law. Late amounts may accrue interest at the lower of 1.5%
 per month or the maximum rate allowed by law, and we may suspend work on overdue
 accounts after written notice.
 
@@ -148,10 +148,12 @@ addresses on record.
 
 ## 15. Governing law
 
-These Terms are governed by the laws of the jurisdiction in which Seta Labs AI is
-established, and the parties submit to the exclusive jurisdiction of its courts,
-unless a SOW specifies otherwise.
+These Terms are governed by the laws of the State of Israel, without regard to its
+conflict-of-laws rules. The competent courts of Tel Aviv-Jaffa have exclusive
+jurisdiction over any dispute arising out of or relating to these Terms, unless a
+SOW specifies otherwise. The UN Convention on Contracts for the International Sale
+of Goods does not apply.
 
 ## 16. Contact
 
-**Seta Labs AI** — hello@setalabs.ai
+**Seta Labs AI**, Israel — hello@setalabs.ai

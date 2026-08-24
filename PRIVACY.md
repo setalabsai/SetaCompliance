@@ -6,7 +6,9 @@ Last updated: 24 August 2026
 This Privacy Policy explains how Seta Labs AI ("Seta Labs", "we", "us") collects,
 uses, and protects personal information when you visit setalabs.ai (the "Site"),
 contact us, or use the AI automation services we build and operate for you (the
-"Services").
+"Services"). Seta Labs AI is based in Israel and processes personal information in
+accordance with Israel's Privacy Protection Law, 5741-1981 and, where applicable,
+the EU/UK GDPR.
 
 ## 1. Information we collect
 
@@ -69,10 +71,14 @@ client on request.
 
 ## 5. International transfers
 
-We and our providers may process information in countries other than yours. Where
-personal data protected by GDPR or similar law is transferred outside its home
-jurisdiction, we rely on an appropriate transfer mechanism such as the European
-Commission's Standard Contractual Clauses.
+We are based in Israel, and we and our providers may process information in Israel
+and in other countries, including the United States and the European Union.
+
+Israel is the subject of a European Commission adequacy decision, so transfers of
+personal data from the EEA to us may be made on that basis. Where an onward
+transfer is made to a country without an adequacy decision, we rely on an
+appropriate safeguard such as the European Commission's Standard Contractual
+Clauses.
 
 ## 6. Retention
 
@@ -91,7 +97,9 @@ organisational measures to protect information under our control.
 
 ## 8. Your rights
 
-Subject to your local law, you may have the right to access, correct, delete,
+Under Israel's Privacy Protection Law you have the right to review personal
+information held about you and to request that inaccurate information be
+corrected or deleted. Subject to your local law, you may also have the right to access, correct, delete,
 export, restrict, or object to the processing of your personal information, and
 to lodge a complaint with a supervisory authority. To make a request, email
 **hello@setalabs.ai**. We will respond within the time required by applicable law.
@@ -112,4 +120,4 @@ material changes will be communicated to active clients directly.
 
 ## 11. Contact
 
-**Seta Labs AI** — hello@setalabs.ai
+**Seta Labs AI**, Israel — hello@setalabs.ai
